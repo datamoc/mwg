@@ -453,7 +453,7 @@
 	"peerDependencies": {
 		"@babylonjs/core": "^9.25.0",
 		"@babylonjs/loaders": "^9.25.0",
-		"@capacitor/core": "^8.5.2",
+		"@capacitor/core": "^9.0.0",
 		"pixi.js": "^8.20.1",
 		"playwright-core": "^1.62.1",
 		"ws": "^8.21.3"
@@ -481,10 +481,10 @@
 	"devDependencies": {
 		"@babylonjs/core": "^9.25.0",
 		"@babylonjs/loaders": "^9.25.0",
-		"@capacitor/android": "^8.5.2",
-		"@capacitor/cli": "^8.4.3",
-		"@capacitor/core": "^8.5.2",
-		"@capacitor/ios": "^8.5.2",
+		"@capacitor/android": "^9.0.0",
+		"@capacitor/cli": "^9.0.0",
+		"@capacitor/core": "^9.0.0",
+		"@capacitor/ios": "^9.0.0",
 		"@types/node": "^26.4.1",
 		"@types/ws": "^8.18.1",
 		"multithreading": "^0.3.52",
