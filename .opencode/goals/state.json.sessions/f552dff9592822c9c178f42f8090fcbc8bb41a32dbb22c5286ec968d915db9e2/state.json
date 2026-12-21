@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "goals": [],
+  "results": [
+    {
+      "condition": "tous les points de la roadmap implémentables sont implémentés",
+      "state": "achieved",
+      "reason": "",
+      "evidence": "Summary: Roadmap : tout ce qui est buildable depuis ce dépôt est implémenté. Release 0.44.0 (08fc21e, poussée, taguée) : items 431-446 livrés, parked 393/394/Syzygy/NNUE fermés, et item 412 prouvé par Publish to npm stagant les deux paquets. Reste 401 (côté port, externe). Check, format, 3271 tests, coverage, build, api, stats, sbom et smoke rétro-audio verts; ci:status vert sur HEAD.\nCriterion: Aucun point de roadmap buildable depuis ce dépôt n'est laissé ouvert | Evidence: ROADMAP.md : seul item numéroté ouvert, 401, 'consumer-side work in the port itself ... a port session picking it up'; ROADMAP.md priority review 2026-10-17 : 'Every numbered item buildable from this repository is closed. 401 is the one numbered item left; 393, 394, Syzygy and NNUE were closed on the same day.'; ROADMAP.md Parked decisions : 320 port-owned, 347 migration externe, 28/30 décision projet, 41 lié à 28/30, Wesnoth review pas une demande\nCriterion: Les items 431-446 issus de la proposition retro-audio sont tous implémentés | Evidence: CLOSED.md : records numérotés 431 à 446 présents (MidiSynth, Playable streamé, budgets, garde-fous décodeurs, .mwp, refus ROM, sfx données, host off-main-thread, musique adaptative, mwg-audio, settings, tests/exemple/docs, Pontifex 51-54); ROADMAP.md : 'Items 431-446 ... All of them are implemented; their records are in [CLOSED.md]'; npm test sur le commit de release : 3271 tests, 0 échec\nCriterion: Les parked items 393, 394, Syzygy et NNUE sont fermés et archivés | Evidence: CLOSED.md ligne 6086 : '393. ~Ableton .agr and Reaper groove formats~ Closed (2026-10-17)'; CLOSED.md ligne 6090 : '394. ~MagentaAIHumanizer~ Closed as too expensive'; CLOSED.md lignes 6094-6096 : Syzygy et NNUE fermés avec leurs raisons écrites\nCriterion: Item 412 (publication de l'alias @datamoc/mwg) est prouvé par la release | Evidence: Workflow 'Publish to npm' run 39017600567 : completed success, npm stage publish OIDC réussi pour les deux paquets, là où 0.38.0 échouait E401 sur l'alias; ROADMAP.md : 'Item 412's trusted-publisher entry is now added; the next release proves it by staging both packages.'; git tag v0.44.0 présent et git rev-list origin/main...main = 0 0\nCriterion: La 1.0 exit checklist ne cache aucune case buildable ici | Evidence: ROADMAP.md : toutes les cases [x], seule la ligne ports reste ouverte, décrite comme 'no longer a checkbox in this repository' (condition externe des mainteneurs)\nCheck: npm run check | passed | exit 0; tsc --noEmit sans erreur sur 0.44.0\nCheck: npm test | passed | exit 0; 3271 tests, 0 échec\nCheck: npm run coverage:check | passed | exit 0; 94.25/91.84/91.46 contre seuils 88/89/82\nCheck: npm run format:check | passed | exit 0; après correction de SyxBank.ts et Dropdown.ts\nCheck: npm run build | passed | exit 0; build pkg + IIFE global, 1122 modules\nCheck: npm run api:check | passed | exit 0; API_REPORT.md et api-surface.json concordants\nCheck: npm run stats:check | passed | exit 0; PROJECT_STATS.* et page statistiques concordants\nCheck: npm run sbom:check | passed | exit 0; sbom.cdx.json concordant avec package-lock.json\nCheck: npm run visual:smoke:retro-audio | passed | exit 0; geste, changement de moteur et repli vérifiés dans Chrome\nCheck: npm run ci:status | passed | exit 0; 4 workflows sur 08fc21e tous en succès\nChanged files: ROADMAP.md (fragment parasite en tête supprimé, parked 393/394/Syzygy/NNUE fermés, priority review 2026-10-17), src/audio/SyxBank.ts (formatage Prettier), src/two-d/ui/Dropdown.ts (formatage Prettier)\nKnown limitations: Item 401 reste ouvert : le travail vit dans le port lui-même et dé-parking via une session de port externe; Le stage npm de 0.44.0 attend l'approbation 2FA de l'utilisateur (npm stage approve), jamais l'agent; La complétude des deux ports de référence reste une condition externe pour 1.0; Le commit de release 08fc21e a été formé par une session parallèle; ma contribution directe y est le formatage des deux fichiers et la suppression du fragment du ROADMAP",
+      "blockedReason": "",
+      "turnCount": 0,
+      "totalTokens": 176551,
+      "usage": {
+        "input": 345805,
+        "output": 11183,
+        "reasoning": 114674,
+        "cacheRead": 7480768,
+        "cacheWrite": 0,
+        "cost": 0,
+        "costKnown": true
+      },
+      "startedAt": 1792221996737,
+      "finishedAt": 1792226221950,
+      "lastStatus": "Goal completed.",
+      "lastCheckpoint": null,
+      "checkpoints": [],
+      "history": [
+        {
+          "type": "set",
+          "detail": "Goal created with limits: 10 auto-continues, 900s, 200 000 context tokens.",
+          "timestamp": 1792221996738
+        },
+        {
+          "type": "completed",
+          "detail": "Marked complete via tool: Summary: Roadmap : tout ce qui est buildable depuis ce dépôt est implémenté. Release 0.44.0 (08fc21e, poussée, taguée) : items 431-446 livrés, parked 393/394/Syzygy/NNUE fermés, et item 412 prouvé par Publish to npm stagant les deux paquets. Reste 401 (côté port, externe). Check, format, 3271 tests, coverage, build, api, stats, sbom et smoke rétro-audio verts; ci:status …",
+          "timestamp": 1792226221944
+        }
+      ],
+      "sessionID": "ses_eb752e3ffffeWicbr8UCDb3Owz"
+    }
+  ],
+  "archives": [
+    {
+      "sessionID": "ses_eb752e3ffffeWicbr8UCDb3Owz",
+      "results": [
+        {
+          "condition": "tous les points de la roadmap implémentables sont implémentés",
+          "state": "achieved",
+          "reason": "",
+          "evidence": "Summary: Roadmap : tout ce qui est buildable depuis ce dépôt est implémenté. Release 0.44.0 (08fc21e, poussée, taguée) : items 431-446 livrés, parked 393/394/Syzygy/NNUE fermés, et item 412 prouvé par Publish to npm stagant les deux paquets. Reste 401 (côté port, externe). Check, format, 3271 tests, coverage, build, api, stats, sbom et smoke rétro-audio verts; ci:status vert sur HEAD.\nCriterion: Aucun point de roadmap buildable depuis ce dépôt n'est laissé ouvert | Evidence: ROADMAP.md : seul item numéroté ouvert, 401, 'consumer-side work in the port itself ... a port session picking it up'; ROADMAP.md priority review 2026-10-17 : 'Every numbered item buildable from this repository is closed. 401 is the one numbered item left; 393, 394, Syzygy and NNUE were closed on the same day.'; ROADMAP.md Parked decisions : 320 port-owned, 347 migration externe, 28/30 décision projet, 41 lié à 28/30, Wesnoth review pas une demande\nCriterion: Les items 431-446 issus de la proposition retro-audio sont tous implémentés | Evidence: CLOSED.md : records numérotés 431 à 446 présents (MidiSynth, Playable streamé, budgets, garde-fous décodeurs, .mwp, refus ROM, sfx données, host off-main-thread, musique adaptative, mwg-audio, settings, tests/exemple/docs, Pontifex 51-54); ROADMAP.md : 'Items 431-446 ... All of them are implemented; their records are in [CLOSED.md]'; npm test sur le commit de release : 3271 tests, 0 échec\nCriterion: Les parked items 393, 394, Syzygy et NNUE sont fermés et archivés | Evidence: CLOSED.md ligne 6086 : '393. ~Ableton .agr and Reaper groove formats~ Closed (2026-10-17)'; CLOSED.md ligne 6090 : '394. ~MagentaAIHumanizer~ Closed as too expensive'; CLOSED.md lignes 6094-6096 : Syzygy et NNUE fermés avec leurs raisons écrites\nCriterion: Item 412 (publication de l'alias @datamoc/mwg) est prouvé par la release | Evidence: Workflow 'Publish to npm' run 39017600567 : completed success, npm stage publish OIDC réussi pour les deux paquets, là où 0.38.0 échouait E401 sur l'alias; ROADMAP.md : 'Item 412's trusted-publisher entry is now added; the next release proves it by staging both packages.'; git tag v0.44.0 présent et git rev-list origin/main...main = 0 0\nCriterion: La 1.0 exit checklist ne cache aucune case buildable ici | Evidence: ROADMAP.md : toutes les cases [x], seule la ligne ports reste ouverte, décrite comme 'no longer a checkbox in this repository' (condition externe des mainteneurs)\nCheck: npm run check | passed | exit 0; tsc --noEmit sans erreur sur 0.44.0\nCheck: npm test | passed | exit 0; 3271 tests, 0 échec\nCheck: npm run coverage:check | passed | exit 0; 94.25/91.84/91.46 contre seuils 88/89/82\nCheck: npm run format:check | passed | exit 0; après correction de SyxBank.ts et Dropdown.ts\nCheck: npm run build | passed | exit 0; build pkg + IIFE global, 1122 modules\nCheck: npm run api:check | passed | exit 0; API_REPORT.md et api-surface.json concordants\nCheck: npm run stats:check | passed | exit 0; PROJECT_STATS.* et page statistiques concordants\nCheck: npm run sbom:check | passed | exit 0; sbom.cdx.json concordant avec package-lock.json\nCheck: npm run visual:smoke:retro-audio | passed | exit 0; geste, changement de moteur et repli vérifiés dans Chrome\nCheck: npm run ci:status | passed | exit 0; 4 workflows sur 08fc21e tous en succès\nChanged files: ROADMAP.md (fragment parasite en tête supprimé, parked 393/394/Syzygy/NNUE fermés, priority review 2026-10-17), src/audio/SyxBank.ts (formatage Prettier), src/two-d/ui/Dropdown.ts (formatage Prettier)\nKnown limitations: Item 401 reste ouvert : le travail vit dans le port lui-même et dé-parking via une session de port externe; Le stage npm de 0.44.0 attend l'approbation 2FA de l'utilisateur (npm stage approve), jamais l'agent; La complétude des deux ports de référence reste une condition externe pour 1.0; Le commit de release 08fc21e a été formé par une session parallèle; ma contribution directe y est le formatage des deux fichiers et la suppression du fragment du ROADMAP",
+          "blockedReason": "",
+          "turnCount": 0,
+          "totalTokens": 176551,
+          "usage": {
+            "input": 345805,
+            "output": 11183,
+            "reasoning": 114674,
+            "cacheRead": 7480768,
+            "cacheWrite": 0,
+            "cost": 0,
+            "costKnown": true
+          },
+          "startedAt": 1792221996737,
+          "finishedAt": 1792226221950,
+          "lastStatus": "Goal completed.",
+          "lastCheckpoint": null,
+          "checkpoints": [],
+          "history": [
+            {
+              "type": "set",
+              "detail": "Goal created with limits: 10 auto-continues, 900s, 200 000 context tokens.",
+              "timestamp": 1792221996738
+            },
+            {
+              "type": "completed",
+              "detail": "Marked complete via tool: Summary: Roadmap : tout ce qui est buildable depuis ce dépôt est implémenté. Release 0.44.0 (08fc21e, poussée, taguée) : items 431-446 livrés, parked 393/394/Syzygy/NNUE fermés, et item 412 prouvé par Publish to npm stagant les deux paquets. Reste 401 (côté port, externe). Check, format, 3271 tests, coverage, build, api, stats, sbom et smoke rétro-audio verts; ci:status …",
+              "timestamp": 1792226221944
+            }
+          ],
+          "sessionID": "ses_eb752e3ffffeWicbr8UCDb3Owz"
+        }
+      ]
+    }
+  ],
+  "orderedSessions": []
+}

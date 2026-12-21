@@ -1,0 +1,206 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: ./index.html
+        - img "mwg" [ref=e5]
+      - navigation [ref=e6]:
+        - link "Examples" [ref=e7] [cursor=pointer]:
+          - /url: ./examples/index.html
+        - link "Getting started" [ref=e8] [cursor=pointer]:
+          - /url: ./getting-started/index.html
+        - link "Bridge tutorial" [ref=e9] [cursor=pointer]:
+          - /url: ./tutorials/bridge/index.html
+        - link "Documentation" [ref=e10] [cursor=pointer]:
+          - /url: ./documentation/index.html
+        - link "Design" [ref=e11] [cursor=pointer]:
+          - /url: ./design/index.html
+        - link "Features" [ref=e12] [cursor=pointer]:
+          - /url: ./features/index.html
+        - link "AI prompt" [ref=e13] [cursor=pointer]:
+          - /url: ./ai-prompt/index.html
+        - link "FAQ" [ref=e14] [cursor=pointer]:
+          - /url: ./faq/index.html
+        - link "Statistics" [ref=e15] [cursor=pointer]:
+          - /url: ./statistics/index.html
+        - link "GitHub" [ref=e16] [cursor=pointer]:
+          - /url: https://github.com/datamoc/mwg
+        - link "Support" [ref=e17] [cursor=pointer]:
+          - /url: https://buy.stripe.com/bJe8wOeUq4oZ2kXfyeaIM00
+  - main [ref=e18]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - paragraph [ref=e22]: a tile-game framework, 2D or 3D
+        - heading "Open it by double-clicking." [level=1] [ref=e23]
+        - paragraph [ref=e24]:
+          - text: "No server, no install, no runtime to download. Build a dungeon crawl, a hand-authored RPG, a creature battle or a dialogue scene: ship it as a folder a player opens directly. The game logic needs no renderer at all, so draw it with"
+          - link "PixiJS" [ref=e25] [cursor=pointer]:
+            - /url: https://pixijs.com
+          - text: in 2D or
+          - link "Babylon.js" [ref=e26] [cursor=pointer]:
+            - /url: https://www.babylonjs.com/
+          - text: in 3D, over
+          - link "rot.js" [ref=e27] [cursor=pointer]:
+            - /url: https://ondras.github.io/rot.js/
+          - text: "'s classic algorithms."
+        - generic [ref=e28]:
+          - link "Get started" [ref=e29] [cursor=pointer]:
+            - /url: ./getting-started/index.html
+          - link "See it running" [ref=e30] [cursor=pointer]:
+            - /url: ./examples/index.html
+          - link "Use with an AI" [ref=e31] [cursor=pointer]:
+            - /url: ./ai-prompt/index.html
+        - code [ref=e33]: npm install @datamoc/mwg pixi.js
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - generic [ref=e36]: index.html
+          - generic [ref=e37]: file://
+        - code [ref=e39]: <script src="mwg.global.js"></script> <script> const game = new mwg.Game(canvas); game.start(TitleScene); </script>
+    - generic [ref=e41]:
+      - paragraph [ref=e42]: the load-bearing rendering feature
+      - heading "Tint can only darken. mwg can also light up." [level=2] [ref=e43]
+      - paragraph [ref=e44]:
+        - text: Every sprite in mwg carries a per-pixel colour transform,
+        - code [ref=e45]: texel × M + A
+        - text: ", computed in the batch shader at no extra cost per sprite. Darkness outside the field of view, a poisoned enemy, a hit flash, a room lit by a fireplace: all of it is that one operation. A framework whose tint is multiply-only, which is what most 2D engines ship, can only ever pull a sprite"
+        - emphasis [ref=e46]: towards black
+        - text: . Drag the sliders.
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - figure [ref=e49]:
+            - generic [ref=e51]:
+              - strong [ref=e52]: Multiply only
+              - text: ": what most engines' tint does"
+          - figure [ref=e53]:
+            - generic [ref=e55]:
+              - strong [ref=e56]: Multiply + add
+              - text: ": what mwg's batcher does"
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59]: multiply
+            - slider [ref=e60]: "0.55"
+            - textbox "multiply" [ref=e61]: "#232a55"
+          - generic [ref=e62]:
+            - generic [ref=e63]: add
+            - slider [ref=e64]: "0"
+            - textbox "add" [ref=e65]: "#ffb347"
+          - generic [ref=e66]:
+            - button "Day" [ref=e67] [cursor=pointer]
+            - button "Outside the FOV" [ref=e68] [cursor=pointer]
+            - button "Poisoned" [ref=e69] [cursor=pointer]
+            - button "Hit flash" [ref=e70] [cursor=pointer]
+            - button "Firelight" [ref=e71] [cursor=pointer]
+    - generic [ref=e73]:
+      - paragraph [ref=e74]: capability spec
+      - heading "Nine reference games, one shared floor" [level=2] [ref=e75]
+      - paragraph [ref=e76]: "Each defines what the others do not need: none is copied, no code, asset, data table or file format is taken from any of them. They mark out the corners of what a tile game has to cover."
+      - table [ref=e77]:
+        - rowgroup [ref=e78]:
+          - row [ref=e79]:
+            - columnheader "reference" [ref=e80]
+            - columnheader "what it demands that the others do not" [ref=e81]
+        - rowgroup [ref=e82]:
+          - row [ref=e83]:
+            - cell [ref=e84]:
+              - link "Shattered Pixel Dungeon" [ref=e85] [cursor=pointer]:
+                - /url: https://shatteredpixel.com/shatteredpd/
+            - cell "generated dungeons, field of view, energy-cost turn scheduling, permadeath, dense inventory UI" [ref=e86]
+          - row [ref=e87]:
+            - cell [ref=e88]:
+              - link "ADOM" [ref=e89] [cursor=pointer]:
+                - /url: https://www.adom.de/
+            - cell "many persistent maps joined by a world map, hunger and long-running effects, skills and attributes, quests inside a roguelike" [ref=e90]
+          - row [ref=e91]:
+            - cell [ref=e92]:
+              - link "RPG Maker" [ref=e93] [cursor=pointer]:
+                - /url: https://www.rpgmakerweb.com/
+              - text: projects
+            - cell "hand-authored maps, events on tiles, dialogue and cutscenes, a party, menu combat, save slots" [ref=e94]
+          - row [ref=e95]:
+            - cell [ref=e96]:
+              - link "Pokémon" [ref=e97] [cursor=pointer]:
+                - /url: https://www.pokemon.com/
+              - text: ", in its traditional form"
+            - cell "encounter tables by terrain, a roster of creatures with derived stats, an effectiveness matrix, speed-ordered battles, capture and storage" [ref=e98]
+          - row [ref=e99]:
+            - cell [ref=e100]:
+              - link "Ren'Py" [ref=e101] [cursor=pointer]:
+                - /url: https://www.renpy.org/
+              - text: conversation scenes
+            - cell "a backdrop with characters standing in front of it, expressions, whoever speaks picked out from the rest, branching written as data" [ref=e102]
+          - row [ref=e103]:
+            - cell [ref=e104]:
+              - link "The Battle for Wesnoth" [ref=e105] [cursor=pointer]:
+                - /url: https://www.wesnoth.org/
+            - cell "hexagonal tactical maps, movement cost and defense by terrain, zone of control, turn-based unit combat with recruiting and upkeep" [ref=e106]
+          - row [ref=e107]:
+            - cell [ref=e108]:
+              - link "Flare" [ref=e109] [cursor=pointer]:
+                - /url: https://flarerpg.org/
+              - text: "'s Empyrean Campaign"
+            - cell "isometric tile maps, loaded straight from Tiled's own isometric export" [ref=e110]
+          - row [ref=e111]:
+            - cell [ref=e112]:
+              - link "Dungeon Crawl Stone Soup" [ref=e113] [cursor=pointer]:
+                - /url: https://crawl.develz.org/
+              - text: (Tiles)
+            - cell "a branching dungeon of many interconnected levels, and autoexplore pathing to the nearest unseen tile" [ref=e114]
+          - row [ref=e115]:
+            - cell [ref=e116]:
+              - link "Twine" [ref=e117] [cursor=pointer]:
+                - /url: https://twinery.org/
+            - cell "a story as named passages, not one linear list - a choice jumps to another passage by name, which can loop back or braid together, entirely on state and no visual stage at all" [ref=e118]
+    - generic [ref=e120]:
+      - paragraph [ref=e121]: running from file://
+      - heading "Opening a page from disk takes three things away" [level=2] [ref=e122]
+      - paragraph [ref=e123]: mwg is shaped around the restrictions, rather than pretending they aren't there.
+      - table [ref=e124]:
+        - rowgroup [ref=e125]:
+          - row [ref=e126]:
+            - columnheader "what is blocked" [ref=e127]
+            - columnheader "consequence" [ref=e128]
+            - columnheader "how mwg handles it" [ref=e129]
+        - rowgroup [ref=e130]:
+          - row [ref=e131]:
+            - cell "ES modules" [ref=e132]
+            - cell [ref=e133]:
+              - code [ref=e134]: <script type="module">
+              - text: will not run
+            - cell "the standalone build is a classic IIFE" [ref=e135]
+          - row [ref=e136]:
+            - cell [ref=e137]:
+              - code [ref=e138]: fetch()
+              - text: / XHR
+            - cell "no asset can be loaded on demand, no directory can be listed" [ref=e139]
+            - cell [ref=e140]:
+              - code [ref=e141]: tools/compile-resources
+              - text: turns assets into scripts loaded before the game
+          - row [ref=e142]:
+            - cell "cross-origin images" [ref=e143]
+            - cell [ref=e144]:
+              - text: an
+              - code [ref=e145]: <img>
+              - text: from a sibling file taints a WebGL texture in Chrome
+            - cell [ref=e146]:
+              - text: assets travel as
+              - code [ref=e147]: "data:"
+              - text: URIs inside those scripts
+      - paragraph [ref=e148]: "The practical effect: resources are compiled at build time, so at runtime every lookup is synchronous. Game code never awaits an asset."
+  - contentinfo [ref=e149]:
+    - generic [ref=e150]:
+      - paragraph [ref=e151]: mwg is licensed under the MPL-2.0. Games built with it carry no licence obligation of their own; improvements to mwg's own files are shared back.
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - link "Examples" [ref=e154] [cursor=pointer]:
+            - /url: ./examples/index.html
+          - link "Getting started" [ref=e155] [cursor=pointer]:
+            - /url: ./getting-started/index.html
+          - link "Bridge tutorial" [ref=e156] [cursor=pointer]:
+            - /url: ./tutorials/bridge/index.html
+          - link "Documentation" [ref=e157] [cursor=pointer]:
+            - /url: ./documentation/index.html
+          - link "FAQ" [ref=e158] [cursor=pointer]:
+            - /url: ./faq/index.html
+        - link [ref=e160] [cursor=pointer]:
+          - /url: https://datamoc.github.io/mwg/
+          - img "powered by mwg" [ref=e161]
