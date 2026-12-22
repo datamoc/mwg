@@ -1,8 +1,8 @@
 {
 	"project": "mwg",
 	"package": "@datamoc/mwg",
-	"version": "0.54.0",
-	"releaseDate": "2026-11-01",
+	"version": "0.54.1",
+	"releaseDate": "2026-12-22",
 	"source": {
 		"files": 411,
 		"lines": 85188,
@@ -168,9 +168,9 @@
 		"declarationFiles": 411
 	},
 	"bundle": {
-		"globalRaw": 1471735,
-		"globalGzip": 445287,
-		"distRaw": 5785036
+		"globalRaw": 1489136,
+		"globalGzip": 450976,
+		"distRaw": 5802437
 	},
 	"quality": {
 		"testToSourceRatio": 0.7

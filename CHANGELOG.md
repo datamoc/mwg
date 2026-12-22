@@ -7,6 +7,23 @@ the public API may still change between minor versions.
 
 ## [Unreleased]
 
+## [0.54.1] - 2026-12-22
+
+A dependency maintenance release: no API change. The standalone `mwg.global.js` now bundles
+PixiJS 8.24.0.
+
+### Changed
+
+- PixiJS 8.22.0 to 8.24.0 (bundled in `mwg.global.js`); peer dependency ranges are unchanged.
+- Development dependencies: Babylon.js 9.40.0, Capacitor 8.7.1, TypeScript 7.1, Vite 8.4,
+  Prettier 3.10, Playwright 1.66, ws 8.23, sharp 0.35.6 and `actions/setup-node` 7.2.0.
+  Capacitor 9 is held back: it drops the Capacitor 8 peer range and needs Node 24.
+
+### Security
+
+- The lockfile takes the fixes for the advisories on vite, cross-spawn, tar, ws and others, and
+  forces `plist` 5 under the Capacitor CLI (a development-only override).
+
 ## [0.54.0] - 2026-11-01
 
 The picture and pathfinding gaps the port hit after adopting 0.53.1, plus a display bridge

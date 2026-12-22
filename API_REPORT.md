@@ -8013,7 +8013,7 @@ build instead.
 
 ### `version` (const)
 
-    export declare const version = "0.54.0";
+    export declare const version = "0.54.1";
 
 ### `VerticalLabel` (class)
 

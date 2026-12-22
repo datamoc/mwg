@@ -1,6 +1,6 @@
 # Project statistics
 
-Generated for **mwg 0.54.0** on 2026-11-01.
+Generated for **mwg 0.54.1** on 2026-12-22.
 
 | Area | Statistics |
 | --- | ---: |
@@ -10,8 +10,8 @@ Generated for **mwg 0.54.0** on 2026-11-01.
 | Examples | 29 runnable examples |
 | Roadmap | 411/462 items complete, 51 open |
 | API | 411 declaration files |
-| Bundle | 1437.2 kB raw, 434.9 kB gzip |
-| Published dist | 5649.4 kB excluding source maps |
+| Bundle | 1454.2 kB raw, 440.4 kB gzip |
+| Published dist | 5666.4 kB excluding source maps |
 | Test-to-source ratio | 0.7x by line count |
 
 ## Source modules
